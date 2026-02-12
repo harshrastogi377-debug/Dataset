@@ -1,0 +1,11 @@
+Patient_ID,Age,Gender,Disease,Doctor,Days_Admitted,Medicine_Cost,Hospital_Bill
+H001,25,Male,Fever,Dr Sharma,2,500,2000
+H002,40,Female,Diabetes,Dr Verma,5,1500,8000
+H003,30,Male,Infection,Dr Khan,4,1200,6000
+H004,60,Female,Blood Pressure,Dr Mehta,6,1800,9000
+H005,35,Male,Fracture,Dr Singh,7,2500,15000
+H006,28,Female,Fever,Dr Sharma,1,300,1500
+H007,50,Male,Heart Problem,Dr Gupta,10,5000,30000
+H008,45,Female,Diabetes,Dr Verma,4,1400,7000
+H009,33,Male,Infection,Dr Khan,3,1000,4500
+H010,55,Female,Blood Pressure,Dr Mehta,5,1600,8500

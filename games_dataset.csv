@@ -1,0 +1,12 @@
+Game_ID,Game_Name,Genre,Platform,Release_Year,Developer,Players_Million,Rating
+G001,Free Fire,Battle Royale,Mobile,2017,Garena,150,4.2
+G002,PUBG,Battle Royale,PC/Mobile,2018,Krafton,120,4.3
+G003,Minecraft,Sandbox,PC/Console,2011,Mojang,200,4.8
+G004,GTA V,Action,PC/Console,2013,Rockstar,180,4.9
+G005,Valorant,FPS,PC,2020,Riot Games,90,4.5
+G006,Among Us,Party,Mobile/PC,2018,InnerSloth,75,4.1
+G007,Fortnite,Battle Royale,PC/Console,2017,Epic Games,160,4.6
+G008,Clash of Clans,Strategy,Mobile,2012,Supercell,130,4.4
+G009,Call of Duty,Action,FPS,PC/Console,2019,Activision,140,4.5
+G010,Roblox,Online Platform,PC/Mobile,2006,Roblox Corp,210,4.3
+
